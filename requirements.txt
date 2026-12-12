@@ -1,0 +1,6 @@
+streamlit>=1.68
+pandas>=2.0
+numpy
+scikit-learn
+plotly
+joblib
